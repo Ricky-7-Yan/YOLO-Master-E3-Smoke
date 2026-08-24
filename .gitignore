@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+artifacts/smoke/*/
+!artifacts/smoke/.gitkeep
+!artifacts/smoke/admission-20260824/
+!artifacts/smoke/admission-20260824/**
+

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "E3 8.24 admission Smoke; one MoT family; not P0",
+  "run_id": "admission-20260824",
+  "family": "mot",
+  "dataset": "coco8.yaml",
+  "sample": {
+    "path": "C:\\Users\\23145\\Desktop\\腾讯犀牛鸟\\datasets\\coco8\\images\\val\\000000000036.jpg",
+    "sha256": "4c28394898302bef227834d63498a0fc54e4295f11c590c8a8ebcba51347bc03",
+    "original_size_wh": [
+      481,
+      640
+    ],
+    "smoke_resize_wh": [
+      64,
+      64
+    ],
+    "normalization": "RGB uint8 / 255.0",
+    "dataset_root": "C:\\Users\\23145\\Desktop\\腾讯犀牛鸟\\datasets\\coco8",
+    "sample_count": 4
+  },
+  "hook_module_class": "C2fMoT",
+  "hooked_modules": [
+    "model.13",
+    "model.16",
+    "model.19",
+    "model.22"
+  ],
+  "captured_records": 4,
+  "hooks_removed": true,
+  "model_parameters": 2927512,
+  "output_type": "tuple",
+  "single_forward_elapsed_ms_smoke_only": 40.44819995760918,
+  "metric_ranges": {
+    "normalized_entropy_min": -0.0,
+    "normalized_entropy_max": 0.6309297535714574,
+    "gini_min": 0.3333333333333335,
+    "gini_max": 0.6666666666666667,
+    "dominant_expert_share_min": 0.5,
+    "dominant_expert_share_max": 1.0
+  },
+  "interpretation_limits": [
+    "The model is randomly initialized; routing values do not establish trained-model quality.",
+    "The single-forward elapsed time is a Smoke observation, not the P1 overhead benchmark.",
+    "Only MoT is covered; MoE/Latent schema closure remains future P0 work."
+  ]
+}

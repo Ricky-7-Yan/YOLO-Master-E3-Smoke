@@ -1,0 +1,18 @@
+schema_version: e3-routing-smoke/v0.1-candidate
+run_id: admission-20260824
+seed: 0
+device: cpu
+family: mot
+baseline_root: ../YOLO-Master-baseline
+model_config: ultralytics/cfg/models/26/yolo26-master-mot-n.yaml
+dataset: coco8.yaml
+dataset_split: val
+sample_index: 0
+image_size: 64
+hook_module_class: C2fMoT
+official_base_ref: acce839c7e895d6b179de7f7093fa879e237cc7b
+local_source_ref: 2b546c86a9574d794238bcf901fb9fd8f61ef01d
+notes: >-
+  E3 8.24 admission Smoke only: one MoT-family routing snapshot on one coco8
+  validation image. This is not P0 and does not claim a three-family schema closure.
+

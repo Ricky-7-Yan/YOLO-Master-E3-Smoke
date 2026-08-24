@@ -1,0 +1,15 @@
+{
+  "path": "C:\\Users\\23145\\Desktop\\腾讯犀牛鸟\\datasets\\coco8\\images\\val\\000000000036.jpg",
+  "sha256": "4c28394898302bef227834d63498a0fc54e4295f11c590c8a8ebcba51347bc03",
+  "original_size_wh": [
+    481,
+    640
+  ],
+  "smoke_resize_wh": [
+    64,
+    64
+  ],
+  "normalization": "RGB uint8 / 255.0",
+  "dataset_root": "C:\\Users\\23145\\Desktop\\腾讯犀牛鸟\\datasets\\coco8",
+  "sample_count": 4
+}

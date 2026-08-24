@@ -1,0 +1,9 @@
+2026-08-24 22:36:57,303 | INFO | scope=E3 admission Smoke only; P0 not claimed
+2026-08-24 22:36:57,303 | INFO | family=mot device=cpu seed=0
+2026-08-24 22:36:57,303 | INFO | official_base_ref=acce839c7e895d6b179de7f7093fa879e237cc7b
+2026-08-24 22:36:57,303 | INFO | local_source_ref=2b546c86a9574d794238bcf901fb9fd8f61ef01d
+2026-08-24 22:36:57,869 | INFO | dataset=coco8.yaml split=val sample=C:\Users\23145\Desktop\腾讯犀牛鸟\datasets\coco8\images\val\000000000036.jpg sha256=4c28394898302bef227834d63498a0fc54e4295f11c590c8a8ebcba51347bc03
+2026-08-24 22:36:58,166 | INFO | registered_hooks=4 modules=['model.13', 'model.16', 'model.19', 'model.22']
+2026-08-24 22:36:59,624 | INFO | captured_records=4 model_parameters=2927512 output_type=tuple
+2026-08-24 22:36:59,624 | INFO | single_forward_elapsed_ms_smoke_only=40.448
+2026-08-24 22:36:59,624 | INFO | result=PASS artifacts=C:\Users\23145\Desktop\腾讯犀牛鸟\实战阶段\E3-五族混合系统路由透视镜\artifacts\smoke\admission-20260824

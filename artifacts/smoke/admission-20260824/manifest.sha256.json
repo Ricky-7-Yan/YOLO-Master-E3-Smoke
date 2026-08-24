@@ -1,0 +1,42 @@
+[
+  {
+    "path": "command.txt",
+    "bytes": 15,
+    "sha256": "757a683f79eff3536ed6de5936272d6b7603c3bce8a390c98d7f34e3c1267c89"
+  },
+  {
+    "path": "config.resolved.yaml",
+    "bytes": 599,
+    "sha256": "b300ce8008d734c117eea33c0a832ed5a3dfcd8132aa4d4770409b2f4e463166"
+  },
+  {
+    "path": "environment.json",
+    "bytes": 769,
+    "sha256": "7cf44cba70bedf8a284896fc2371d5f877542aed0e1da6b9e11ad171dbf4b77d"
+  },
+  {
+    "path": "full.log",
+    "bytes": 1016,
+    "sha256": "be7ad5bbdd99e2cab9ebb4572b30a34e925f3f5a744f75f53e787c23acf7bab0"
+  },
+  {
+    "path": "input.json",
+    "bytes": 431,
+    "sha256": "e47a27a504d3e51213753871d837af1a9154fb62ca4b743e368ca03baaa1baef"
+  },
+  {
+    "path": "routing_snapshot.jsonl",
+    "bytes": 7231,
+    "sha256": "90383d0eb1a5a91ff22c8bc91b122712e1d963c17a37dfb9a4d12b9e095389bf"
+  },
+  {
+    "path": "routing_snapshot.png",
+    "bytes": 96097,
+    "sha256": "4bf03b08bd1fa31f2d0749b7f9ce6d4b70068bd706970d0db0fc8e69c67088c7"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 1521,
+    "sha256": "e2adb7c4657aa96b883f0aca382589ab187e22f02839670bd4f362feb59befc4"
+  }
+]

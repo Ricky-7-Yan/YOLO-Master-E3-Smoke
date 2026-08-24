@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-08-24T22:36:59+08:00",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\23145\\Desktop\\腾讯犀牛鸟\\实战阶段\\YOLO-Master-baseline\\.venv\\Scripts\\python.exe",
+  "torch": "2.13.0+cpu",
+  "ultralytics": "8.4.101",
+  "matplotlib": "3.11.1",
+  "pillow": "12.3.0",
+  "torch_cuda_available": false,
+  "torch_num_threads": 16,
+  "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "baseline_root": "C:\\Users\\23145\\Desktop\\腾讯犀牛鸟\\实战阶段\\YOLO-Master-baseline",
+  "baseline_git_head": "2b546c86a9574d794238bcf901fb9fd8f61ef01d",
+  "baseline_git_status_short": ""
+}
